@@ -1,0 +1,11 @@
+.metadata/
+.recommenders/
+.settings/
+.classpath
+.project
+**/target/
+**/*.class
+**/*.log
+**/*.lck
+.DS_Store
+Thumbs.db
